@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="DESVELO — where the stars meet the strings. A premium music player demo.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#090910">
+  <title>DESVELO</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { background: #090910; margin: 0; min-height: 100%; }
+    body { overscroll-behavior: none; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #f7f5ff; font: 700 12px system-ui; letter-spacing: 3px; background: radial-gradient(circle at 50% 35%, #302054, #090910 68%); }
+    #loading span { opacity: .8; }
+  </style>
+</head>
+<body>
+  <div id="loading"><span>DESVELO · TUNING THE NIGHT</span></div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      const loading = document.getElementById('loading');
+      if (loading) loading.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
